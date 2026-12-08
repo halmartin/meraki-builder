@@ -1,5 +1,28 @@
 # meraki-builder
 
+This repository was created in 2020 when there were no alternative firmwares for
+Meraki MS/MX devices.
+
+Since then, LLMs have made creating open drivers for these devices much easier.
+
+Unofficial OpenWrt support is coming for the MS220/MS320 series, and probably
+the MX80 if anyone has tokens to throw at the problem.
+
+Other MS devices like the MS420, MS210/225/250, and MS350 do not have secure boot
+but are based on Broadcom. An experimental firmware is available upon request,
+however again, probably someone with a determined LLM can do a better job.
+
+Newer Meraki devices like the MS120/130/150, MS355/420, and MX series use secure
+boot, which makes a custom firmware much harder. Please refer to the issues in this
+repository for a background on why those devices remain unsupported.
+
+Please, do not actively develop with the code in this repository, it should be
+seen and used for historical reference, not as state-of-the-art. I am not accepting
+PRs for improvements on the code in this repo, and have no plans to maintain it
+into the future.
+
+----
+
 ## MS switches
 Scripts and tools to assemble firmware images for the following Meraki switches:
 * MS220-8(P)
